@@ -13,6 +13,7 @@
 
   function merchantFor(a, host) {
     if (AMAZON.test(host)) return 'Amazon';
+    if (/(^|\.)etsy\.com$/.test(host)) return 'Etsy (Grid & Glow)'; // our own shop
     var brandEl = a.closest('.deal-card') ? a.closest('.deal-card').querySelector('.deal-brand')
       : a.closest('.brand-card') ? a.closest('.brand-card').querySelector('.brand-name')
       : a.closest('.gg-spot li') ? a.closest('.gg-spot li').querySelector('em') : null;
@@ -27,7 +28,7 @@
   function pickName(s) { return clean(s).replace(/^\d+\.\s*/, '').replace(/:\s+Best\b.*$/i, ''); }
 
   function productFor(a) {
-    var card = a.closest('.product-rec, .product-card, .featured-card, .deal-card, .brand-card, .gg-spot li, .bts-card');
+    var card = a.closest('.product-rec, .product-card, .featured-card, .deal-card, .brand-card, .gg-spot li, .bts-card, .gg-shop');
     if (card) {
       var h = card.querySelector('h3, .card-title, .featured-title, .deal-title, .brand-name, .bts-card-name, strong');
       if (h) return { product: clean(text(h)), where: card.className.split(' ')[0] };

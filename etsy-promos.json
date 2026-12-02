@@ -1,0 +1,28 @@
+{
+  "_howto": "Each promo adds a 'From our shop' box to the listed posts. Edit, then run: node build-etsy-promos.mjs. Remove a promo (or a post from its list) and re-run to take boxes down.",
+  "shopUrl": "https://www.etsy.com/shop/TheGridAndGlow",
+  "promos": [
+    {
+      "id": "skincare-planner",
+      "url": "https://www.etsy.com/listing/4630762202/skincare-routine-planner-pdf-printable",
+      "image": "/images/etsy/skincare-planner-cover.jpg",
+      "title": "The Skincare Routine Planner (Printable PDF)",
+      "blurb": "Build your AM and PM routine, track it for two weeks, and log every product you try. 10 printable pages, including an ingredient cheat sheet and 30-day skin diary.",
+      "price": "$9",
+      "posts": [
+        "best-retinol-serums-2026",
+        "best-niacinamide-serums-2026",
+        "best-hyaluronic-acid-serums-2026",
+        "best-peptide-serums-2026",
+        "best-face-sunscreens-2026",
+        "best-exfoliating-toners-2026",
+        "best-cleansing-balms-2026",
+        "best-eye-creams-2026",
+        "best-facial-oils-2026",
+        "best-overnight-face-masks-2026",
+        "best-acne-patches-2026",
+        "best-gifts-for-skincare-lovers-2026"
+      ]
+    }
+  ]
+}
