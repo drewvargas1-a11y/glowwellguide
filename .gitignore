@@ -6,3 +6,4 @@ temporary screenshots/
 
 # Node
 node_modules/
+*.icloud
