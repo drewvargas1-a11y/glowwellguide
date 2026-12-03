@@ -7,7 +7,7 @@ const ROOT = fileURLToPath(new URL('.', import.meta.url));
 const cfg = JSON.parse(fs.readFileSync(ROOT + 'etsy-promos.json', 'utf8'));
 const START = '<!-- ETSY-PROMO:START -->';
 const END = '<!-- ETSY-PROMO:END -->';
-const blockRe = new RegExp(`\\n?\\s*${START}[\\s\\S]*?${END}`, 'g');
+const blockRe = new RegExp(`\\n?\\s*${START}[\\s\\S]*?${END}\\n?`, "g");
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const byPost = new Map();
